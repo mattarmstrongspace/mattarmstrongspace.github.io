@@ -1798,3 +1798,15 @@ html.theme-light .article-inline-image img {
   margin-top: 0.25rem;
   font-size: 0.9em;
 }
+
+/* Edo Museum Image Carousel */
+.edo-carousel-image {
+  width: 70%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .edo-carousel-image {
+    width: 100%;
+  }
+}
