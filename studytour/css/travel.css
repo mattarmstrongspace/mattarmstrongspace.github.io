@@ -1766,3 +1766,35 @@ html.theme-light .article-inline-image img {
 .comments-container {
     width: 100%;
 }
+
+/* ================================
+   Academic References
+================================ */
+
+.references-section {
+  margin-top: 5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-color, currentColor);
+}
+
+.references-header h2 {
+  margin-top: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.references-list {
+  padding-left: 1.5rem;
+}
+
+.references-list li {
+  margin-bottom: 1.25rem;
+  padding-left: 0.5rem;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.references-list a {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.9em;
+}
