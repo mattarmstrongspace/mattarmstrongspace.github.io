@@ -1810,3 +1810,82 @@ html.theme-light .article-inline-image img {
     width: 100%;
   }
 }
+
+/* Photo carousels used in individual journal entries */
+.journal-carousel {
+  margin: 2.5rem 0 3.5rem;
+}
+
+.journal-carousel .carousel {
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--surface, #171717);
+}
+
+.journal-carousel .carousel-inner {
+  background: var(--surface, #171717);
+}
+
+.journal-carousel .carousel-item {
+  text-align: center;
+}
+
+.journal-carousel .carousel-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 75vh;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.journal-carousel .carousel-control-prev,
+.journal-carousel .carousel-control-next {
+  width: 12%;
+  opacity: 0.85;
+}
+
+.journal-carousel .carousel-indicators {
+  margin-bottom: 0.9rem;
+  gap: 0.35rem;
+}
+
+.journal-carousel .carousel-indicators [data-bs-target] {
+  width: 22px;
+  height: 3px;
+  margin: 0;
+  border: 0;
+  opacity: 0.55;
+}
+
+.journal-carousel .carousel-indicators .active {
+  opacity: 1;
+}
+
+.journal-carousel-caption {
+  margin: 0.8rem 0 0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted, #999);
+}
+
+.journal-carousel-caption span {
+  padding: 0 0.35rem;
+  opacity: 0.6;
+}
+
+@media (max-width: 576px) {
+  .journal-carousel {
+    margin: 2rem 0 2.75rem;
+  }
+
+  .journal-carousel .carousel-inner {
+    aspect-ratio: 4 / 3;
+  }
+
+  .journal-carousel .carousel-indicators {
+    margin-bottom: 0.65rem;
+  }
+}
